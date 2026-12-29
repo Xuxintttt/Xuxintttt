@@ -2,6 +2,12 @@
 
 我在研究网络系统失效时，程序能知道什么，以及它能在什么时候真正阻止一次传输。这里有数学推导、工程实现和可以复算的实验记录。
 
+## [第十问](https://github.com/Xuxintttt/network-research-notes/blob/v1.1/notes/10.md)
+
+MiniGate Solo 到 4.7.4 只有三次公开提交，我能从本地档案讲清哪些修改？一次 AI 辅助修复通过了旧测试，为什么我还要追问？如果明年不能再用 AI，我最没把握独立维护哪一块？
+
+[五页开发复盘](https://github.com/Xuxintttt/network-research-notes/blob/v1.1/papers/10.pdf)　·　[一个函数的六次变化](https://github.com/Xuxintttt/network-research-notes/blob/v1.1/history/changes.diff)　·　[源码与复验](https://github.com/Xuxintttt/network-research-notes/blob/v1.1/history/README.md)
+
 ## [一条连接，九个问题](https://github.com/Xuxintttt/network-research-notes)
 
 下载还在走，小请求为什么会卡住？许可已经过期，旧连接为什么还会收到回显？从这些具体问题出发，我把原始观察、模型假设、反例和复验结果整理成四篇研究稿。
