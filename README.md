@@ -2,6 +2,12 @@
 
 我在研究网络系统失效时，程序能知道什么，以及它能在什么时候真正阻止一次传输。这里有数学推导、工程实现和可以复算的实验记录。
 
+## [第九条 SSH 连接值多少？](https://github.com/Xuxintttt/network-research-notes/blob/v1.2/studies/ssh-sensitivity/review.md)
+
+在原稿的一个假设情景中，九条比八条每次请求只省 5.31 微秒的模型成本。重新划分下载窗口，答案就变了。这篇工程研究笔记保留了原始预印本的计算，补上稳健性证明，并用 432 次本机 SSH 小消息比较共享、独立预热和逐次新建。
+
+[十页 PDF](https://github.com/Xuxintttt/network-research-notes/blob/v1.2/studies/ssh-sensitivity/sensitivity.pdf)　·　[实验过程与原始数据](https://github.com/Xuxintttt/network-research-notes/blob/v1.2/studies/ssh-sensitivity/DATA.md)　·　[交互演示下载](https://github.com/Xuxintttt/network-research-notes/releases/download/v1.2/ssh-sensitivity.html)　·　[原始预印本](https://github.com/Xuxintttt/ssh-multiplexing-study/tree/ba6706e5f4c2c0e01046895fa690694ae9d7e5fe)
+
 ## [第十问](https://github.com/Xuxintttt/network-research-notes/blob/v1.1/notes/10.md)
 
 MiniGate Solo 到 4.7.4 只有三次公开提交，我能从本地档案讲清哪些修改？一次 AI 辅助修复通过了旧测试，为什么我还要追问？如果明年不能再用 AI，我最没把握独立维护哪一块？
