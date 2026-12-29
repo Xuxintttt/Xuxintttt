@@ -1,0 +1,22 @@
+# Xuxintttt
+
+我在研究网络系统失效时，程序能知道什么，以及它能在什么时候真正阻止一次传输。这里有数学推导、工程实现和可以复算的实验记录。
+
+## [一条连接，九个问题](https://github.com/Xuxintttt/network-research-notes)
+
+下载还在走，小请求为什么会卡住？许可已经过期，旧连接为什么还会收到回显？从这些具体问题出发，我把原始观察、模型假设、反例和复验结果整理成四篇研究稿。
+
+[**阅读合订本**](https://github.com/Xuxintttt/network-research-notes/blob/v1.0/papers/collection.pdf)　·　[九问短答](https://github.com/Xuxintttt/network-research-notes/blob/v1.0/DEFENSE.md)　·　[开发记录与人机分工](https://github.com/Xuxintttt/network-research-notes/blob/v1.0/RECORD.md)　·　[数据与复算](https://github.com/Xuxintttt/network-research-notes/blob/v1.0/REPRODUCE.md)
+
+1. [SSH 跨流等待与连接数选择](https://github.com/Xuxintttt/network-research-notes/blob/v1.0/papers/01.pdf) · 共享传输、整数优化与配对推断
+2. [许可到期后，旧连接还能传数据吗？](https://github.com/Xuxintttt/network-research-notes/blob/v1.0/papers/02.pdf) · PF、nftables、WFP 与热点恢复
+3. [远程更改网络策略时，怎样知道已提交？](https://github.com/Xuxintttt/network-research-notes/blob/v1.0/papers/03.pdf) · 文件信任、回执丢失与回滚
+4. [过期的观测还能支持多长的许可？](https://github.com/Xuxintttt/network-research-notes/blob/v1.0/papers/04.pdf) · 部分观测、故障轮换与期限
+
+## 原始研究与软件
+
+[SSH 复用预印本](https://github.com/Xuxintttt/ssh-multiplexing-study)　·　[网络隔离许可预印本](https://github.com/Xuxintttt/network-isolation-leases)
+
+[DuskRain NetworkFix](https://github.com/Xuxintttt/duskrain-networkfix)　·　[MiniGate Solo](https://github.com/Xuxintttt/MiniGate-Solo)　·　[Windows 内核实验](https://github.com/Xuxintttt/MiniGate-Solo-Windows)　·　[项目沿革](https://github.com/Xuxintttt/network-research-notes/blob/v1.0/RECORD.md)
+
+这些研究稿使用 AI 辅助整理、推导、编程与排版，未经同行评审。欢迎围绕固定连接池的随机化实验、存量流撤销和延迟观测下的许可边界讨论合作。
